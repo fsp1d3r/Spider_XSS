@@ -12,7 +12,7 @@ Spider_XSS_PDF is a security research project that demonstrates how improper han
 
 - PDF file rendering
 - URL redirection
-- User input validation
+- XSS
 
 can lead to potential security risks like XSS-related behavior or open redirect issues in vulnerable systems.
 
@@ -52,6 +52,4 @@ To prevent these issues:
 - Use sandboxed iframes for file previews
 - Avoid executing untrusted content in the browser
 
----
 
-## 📁 Project Structure
